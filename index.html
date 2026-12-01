@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2 - Product Browse</title>
+    <link rel="stylesheet" href="stylesheets/style.css">
+</head>
+
+
+<body>
+    <header>
+        <h1>Store</h1>
+
+
+
+        <nav>
+            <ul>
+                <li><button type="button" data-view="home-view">Home</button></li>
+                <li><button type="button" data-view="browser-view">Browse</button></li>
+                <li><button type="button" data-view="cart-view" class="cartCount">Cart</button></li>
+                <li><button type="button" id="about-button">About</button></li>
+            </ul>
+        </nav>
+    </header>
+<dialog id="about-dialog">
+        <h2>About Us</h2>
+        <p>COMP 3512 - Assignment 2</p>
+        <p>Developed by:Alexander Yoseph & Jolayemi Akapo </p>
+        <p>This project is a single-page e-commerce application.</p>
+
+        <h3>Technologies Used</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>DummyJSON API</li>
+        </ul>
+
+<form method="dialog">
+            <button type="submit">Close</button>
+        </form>
+    </dialog>
+    <footer>
+        <p>COMP 3512 - Assignment 2</p>
+    </footer>
+    <div id="snackbar"></div>
+    <script type="module" src="script.js">
+    </script>
+</body>
+
+</html>
